@@ -8422,9 +8422,7 @@ fill="#000000" stroke="none">
     }
 
     function _isyaratModeUji() {
-        var atribut = _atributSkrip("isyarat-uji");
-        if (atribut === "1" || atribut === "0") return atribut === "1";
-        return ["localhost", "127.0.0.1", "[::1]"].includes(window.location.hostname);
+        return _atributSkrip("isyarat-uji") !== "0";
     }
 
     function _isyaratAlamat3D() {
